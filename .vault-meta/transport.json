@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "detected_at": "",
+  "preferred": "filesystem",
+  "fallback_chain": ["filesystem"],
+  "manual_override": false,
+  "transports": {
+    "cli": {
+      "present": false,
+      "binary": "",
+      "version": ""
+    },
+    "filesystem": {
+      "present": true,
+      "notes": "Always available when the agent can read and write this vault folder."
+    },
+    "mcp": {
+      "present": null,
+      "notes": "Optional future enhancement. Not required for the template."
+    }
+  },
+  "obsidian_running": false
+}

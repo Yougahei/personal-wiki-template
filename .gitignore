@@ -1,0 +1,31 @@
+.DS_Store
+.Trash/
+__pycache__/
+*.py[cod]
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/
+
+# Keep raw source bodies local by default. Only indexes and manifest are committed.
+raw/unprocessed/**
+!raw/unprocessed/
+!raw/unprocessed/**/
+!raw/unprocessed/**/.gitkeep
+
+raw/processed/**
+!raw/processed/
+!raw/processed/.gitkeep
+
+raw/assets/**
+!raw/assets/
+!raw/assets/.gitkeep
+
+# Runtime lock and lint outputs are local.
+.vault-meta/locks/**
+!.vault-meta/locks/
+!.vault-meta/locks/.gitkeep
+
+.vault-meta/lint/**
+!.vault-meta/lint/
+!.vault-meta/lint/.gitkeep

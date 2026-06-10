@@ -1,0 +1,21 @@
+{
+  "name": "personal-wiki-template",
+  "version": "0.2.0",
+  "description": "Local-first Personal LLM Wiki template plugin for Obsidian, Codex, and Claude Code workflows.",
+  "author": {
+    "name": "<your-name>",
+    "url": "https://github.com/<your-github-user>"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/<your-github-user>/personal-wiki-template",
+  "repository": "https://github.com/<your-github-user>/personal-wiki-template",
+  "keywords": [
+    "obsidian",
+    "llm-wiki",
+    "personal-knowledge-base",
+    "markdown",
+    "local-first",
+    "codex",
+    "claude"
+  ]
+}

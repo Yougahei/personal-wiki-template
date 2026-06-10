@@ -1,0 +1,34 @@
+/* Lightweight personal-wiki visual cues. */
+
+.nav-file-title[data-path^="wiki/sources/"] {
+  color: #2563eb;
+}
+
+.nav-file-title[data-path^="wiki/concepts/"] {
+  color: #047857;
+}
+
+.nav-file-title[data-path^="wiki/entities/"] {
+  color: #7c3aed;
+}
+
+.nav-file-title[data-path^="wiki/synthesis/"] {
+  color: #b45309;
+}
+
+.nav-file-title[data-path^="wiki/questions/"] {
+  color: #be123c;
+}
+
+.nav-file-title[data-path^="wiki/projects/"] {
+  color: #0f766e;
+}
+
+.callout[data-callout="gap"] {
+  --callout-color: 180, 83, 9;
+}
+
+.callout[data-callout="contradiction"] {
+  --callout-color: 190, 18, 60;
+}
+
